@@ -1,0 +1,1116 @@
+[
+{
+  "model": "app.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$DrkuyQmPiJ11v3U6U6NRtD$pEsw4M1JcLjX1CLCfFRWlVpiZ38Mv5CcsPLhPNGcR+w=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "advisor1",
+    "first_name": "Maria",
+    "last_name": "Santos",
+    "email": "advisor1@school.edu",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T10:15:48.756Z",
+    "role": "advisor",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "app.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$4fNoqorKsivkgvAF1gXQyn$I/2Z2nE8tiLLaByzXVzWU1SCYi5WAT2I/QWtBbVlqQM=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "advisor2",
+    "first_name": "Jose",
+    "last_name": "Ramirez",
+    "email": "advisor2@school.edu",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T10:15:49.210Z",
+    "role": "advisor",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "app.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$fiRPxQLciDQio82tZY8yvU$EnPt3e/m2TAQ6ieyFqCNJCGvugyZjME7oVFYSpBJIjg=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student1",
+    "first_name": "Ana",
+    "last_name": "Reyes",
+    "email": "student1@school.edu",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T10:15:49.653Z",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "app.user",
+  "pk": 4,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$MUx1EiEhTZ8x8V0RTrCt1p$Et5GrWvR/LQ0XjE0IOaEq0Y2m5UpJ3loxzgQWbBTqhw=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student2",
+    "first_name": "Ben",
+    "last_name": "Cruz",
+    "email": "student2@school.edu",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T10:15:50.105Z",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "app.user",
+  "pk": 5,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$jzUJjsxcrOnVGJmauHjM5p$dzFRsJ1eiTqyckKZdV43AEaZXA+vxygO/nLZJAEqU7k=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student3",
+    "first_name": "Carla",
+    "last_name": "Dizon",
+    "email": "student3@school.edu",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T10:15:50.549Z",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "app.user",
+  "pk": 6,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$Wj3aYsCkTS6YVfHcWPV4P5$gm0vr2rh/1eXovhTOLXzcsDYljkNcfmuRjHZ25IT1nA=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student4",
+    "first_name": "Dan",
+    "last_name": "Lopez",
+    "email": "student4@school.edu",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T10:15:50.993Z",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "app.user",
+  "pk": 7,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$ZCMUANRQvINq1HnhOuyvbg$dCURfG53QebfWJWNJQ0mW4wxISqesZfzQSr+U1uLVnE=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student5",
+    "first_name": "Ella",
+    "last_name": "Garcia",
+    "email": "student5@school.edu",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T10:15:51.438Z",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "app.company",
+  "pk": 1,
+  "fields": {
+    "name": "TechNova Solutions"
+  }
+},
+{
+  "model": "app.company",
+  "pk": 2,
+  "fields": {
+    "name": "BlueWave Software"
+  }
+},
+{
+  "model": "app.company",
+  "pk": 3,
+  "fields": {
+    "name": "Mindanao Data Corp"
+  }
+},
+{
+  "model": "app.placement",
+  "pk": 1,
+  "fields": {
+    "student": 3,
+    "advisor": 1,
+    "company": 1,
+    "required_hours": 240,
+    "start_date": "2026-10-19",
+    "end_date": "2027-02-19"
+  }
+},
+{
+  "model": "app.placement",
+  "pk": 2,
+  "fields": {
+    "student": 4,
+    "advisor": 1,
+    "company": 2,
+    "required_hours": 240,
+    "start_date": "2026-10-19",
+    "end_date": "2027-02-19"
+  }
+},
+{
+  "model": "app.placement",
+  "pk": 3,
+  "fields": {
+    "student": 5,
+    "advisor": 1,
+    "company": 3,
+    "required_hours": 240,
+    "start_date": "2026-10-19",
+    "end_date": "2027-02-19"
+  }
+},
+{
+  "model": "app.placement",
+  "pk": 4,
+  "fields": {
+    "student": 6,
+    "advisor": 2,
+    "company": 1,
+    "required_hours": 240,
+    "start_date": "2026-10-19",
+    "end_date": "2027-02-19"
+  }
+},
+{
+  "model": "app.placement",
+  "pk": 5,
+  "fields": {
+    "student": 7,
+    "advisor": 2,
+    "company": 2,
+    "required_hours": 240,
+    "start_date": "2026-10-19",
+    "end_date": "2027-02-19"
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 1,
+  "fields": {
+    "placement": 1,
+    "date": "2026-10-19",
+    "clock_in": "2026-10-19T00:00:00Z",
+    "clock_out": "2026-10-19T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 2,
+  "fields": {
+    "placement": 1,
+    "date": "2026-10-20",
+    "clock_in": "2026-10-20T00:00:00Z",
+    "clock_out": "2026-10-20T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 3,
+  "fields": {
+    "placement": 1,
+    "date": "2026-10-21",
+    "clock_in": "2026-10-21T00:00:00Z",
+    "clock_out": "2026-10-21T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 4,
+  "fields": {
+    "placement": 1,
+    "date": "2026-10-22",
+    "clock_in": "2026-10-22T00:00:00Z",
+    "clock_out": "2026-10-22T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 5,
+  "fields": {
+    "placement": 1,
+    "date": "2026-10-23",
+    "clock_in": "2026-10-23T00:00:00Z",
+    "clock_out": "2026-10-23T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 6,
+  "fields": {
+    "placement": 1,
+    "date": "2026-10-26",
+    "clock_in": "2026-10-26T00:00:00Z",
+    "clock_out": "2026-10-26T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 7,
+  "fields": {
+    "placement": 1,
+    "date": "2026-10-27",
+    "clock_in": "2026-10-27T00:00:00Z",
+    "clock_out": "2026-10-27T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 8,
+  "fields": {
+    "placement": 1,
+    "date": "2026-10-28",
+    "clock_in": "2026-10-28T00:00:00Z",
+    "clock_out": "2026-10-28T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 9,
+  "fields": {
+    "placement": 1,
+    "date": "2026-10-29",
+    "clock_in": "2026-10-29T00:00:00Z",
+    "clock_out": "2026-10-29T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 10,
+  "fields": {
+    "placement": 1,
+    "date": "2026-10-30",
+    "clock_in": "2026-10-30T00:00:00Z",
+    "clock_out": "2026-10-30T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 11,
+  "fields": {
+    "placement": 1,
+    "date": "2026-11-02",
+    "clock_in": "2026-11-02T00:00:00Z",
+    "clock_out": "2026-11-02T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 12,
+  "fields": {
+    "placement": 1,
+    "date": "2026-11-03",
+    "clock_in": "2026-11-03T00:00:00Z",
+    "clock_out": "2026-11-03T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 13,
+  "fields": {
+    "placement": 1,
+    "date": "2026-11-04",
+    "clock_in": "2026-11-04T00:00:00Z",
+    "clock_out": "2026-11-04T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 14,
+  "fields": {
+    "placement": 1,
+    "date": "2026-11-05",
+    "clock_in": "2026-11-05T00:00:00Z",
+    "clock_out": "2026-11-05T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "pending",
+    "advisor_comment": "",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 15,
+  "fields": {
+    "placement": 1,
+    "date": "2026-11-06",
+    "clock_in": "2026-11-06T00:00:00Z",
+    "clock_out": "2026-11-06T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "pending",
+    "advisor_comment": "",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 16,
+  "fields": {
+    "placement": 2,
+    "date": "2026-10-19",
+    "clock_in": "2026-10-19T00:00:00Z",
+    "clock_out": "2026-10-19T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 17,
+  "fields": {
+    "placement": 2,
+    "date": "2026-10-20",
+    "clock_in": "2026-10-20T00:00:00Z",
+    "clock_out": "2026-10-20T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 18,
+  "fields": {
+    "placement": 2,
+    "date": "2026-10-21",
+    "clock_in": "2026-10-21T00:00:00Z",
+    "clock_out": "2026-10-21T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 19,
+  "fields": {
+    "placement": 2,
+    "date": "2026-10-22",
+    "clock_in": "2026-10-22T00:00:00Z",
+    "clock_out": "2026-10-22T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 20,
+  "fields": {
+    "placement": 2,
+    "date": "2026-10-23",
+    "clock_in": "2026-10-23T00:00:00Z",
+    "clock_out": "2026-10-23T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 21,
+  "fields": {
+    "placement": 2,
+    "date": "2026-10-26",
+    "clock_in": "2026-10-26T00:00:00Z",
+    "clock_out": "2026-10-26T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 22,
+  "fields": {
+    "placement": 2,
+    "date": "2026-10-27",
+    "clock_in": "2026-10-27T00:00:00Z",
+    "clock_out": "2026-10-27T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 23,
+  "fields": {
+    "placement": 2,
+    "date": "2026-10-28",
+    "clock_in": "2026-10-28T00:00:00Z",
+    "clock_out": "2026-10-28T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 24,
+  "fields": {
+    "placement": 2,
+    "date": "2026-10-29",
+    "clock_in": "2026-10-29T00:00:00Z",
+    "clock_out": "2026-10-29T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 25,
+  "fields": {
+    "placement": 2,
+    "date": "2026-10-30",
+    "clock_in": "2026-10-30T00:00:00Z",
+    "clock_out": "2026-10-30T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 26,
+  "fields": {
+    "placement": 2,
+    "date": "2026-11-02",
+    "clock_in": "2026-11-02T00:00:00Z",
+    "clock_out": "2026-11-02T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 27,
+  "fields": {
+    "placement": 2,
+    "date": "2026-11-03",
+    "clock_in": "2026-11-03T00:00:00Z",
+    "clock_out": "2026-11-03T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "pending",
+    "advisor_comment": "",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 28,
+  "fields": {
+    "placement": 2,
+    "date": "2026-11-04",
+    "clock_in": "2026-11-04T00:00:00Z",
+    "clock_out": "2026-11-04T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "pending",
+    "advisor_comment": "",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 29,
+  "fields": {
+    "placement": 3,
+    "date": "2026-10-19",
+    "clock_in": "2026-10-19T00:00:00Z",
+    "clock_out": "2026-10-19T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 30,
+  "fields": {
+    "placement": 3,
+    "date": "2026-10-20",
+    "clock_in": "2026-10-20T00:00:00Z",
+    "clock_out": "2026-10-20T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 31,
+  "fields": {
+    "placement": 3,
+    "date": "2026-10-21",
+    "clock_in": "2026-10-21T00:00:00Z",
+    "clock_out": "2026-10-21T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 32,
+  "fields": {
+    "placement": 3,
+    "date": "2026-10-22",
+    "clock_in": "2026-10-22T00:00:00Z",
+    "clock_out": "2026-10-22T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 33,
+  "fields": {
+    "placement": 3,
+    "date": "2026-10-23",
+    "clock_in": "2026-10-23T00:00:00Z",
+    "clock_out": "2026-10-23T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 34,
+  "fields": {
+    "placement": 3,
+    "date": "2026-10-26",
+    "clock_in": "2026-10-26T00:00:00Z",
+    "clock_out": "2026-10-26T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 35,
+  "fields": {
+    "placement": 3,
+    "date": "2026-10-27",
+    "clock_in": "2026-10-27T00:00:00Z",
+    "clock_out": "2026-10-27T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 36,
+  "fields": {
+    "placement": 3,
+    "date": "2026-10-28",
+    "clock_in": "2026-10-28T00:00:00Z",
+    "clock_out": "2026-10-28T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 1,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 37,
+  "fields": {
+    "placement": 3,
+    "date": "2026-10-29",
+    "clock_in": "2026-10-29T00:00:00Z",
+    "clock_out": "2026-10-29T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "pending",
+    "advisor_comment": "",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 38,
+  "fields": {
+    "placement": 3,
+    "date": "2026-10-30",
+    "clock_in": "2026-10-30T00:00:00Z",
+    "clock_out": "2026-10-30T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "pending",
+    "advisor_comment": "",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 39,
+  "fields": {
+    "placement": 4,
+    "date": "2026-10-19",
+    "clock_in": "2026-10-19T00:00:00Z",
+    "clock_out": "2026-10-19T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 40,
+  "fields": {
+    "placement": 4,
+    "date": "2026-10-20",
+    "clock_in": "2026-10-20T00:00:00Z",
+    "clock_out": "2026-10-20T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 41,
+  "fields": {
+    "placement": 4,
+    "date": "2026-10-21",
+    "clock_in": "2026-10-21T00:00:00Z",
+    "clock_out": "2026-10-21T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 42,
+  "fields": {
+    "placement": 4,
+    "date": "2026-10-22",
+    "clock_in": "2026-10-22T00:00:00Z",
+    "clock_out": "2026-10-22T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 43,
+  "fields": {
+    "placement": 4,
+    "date": "2026-10-23",
+    "clock_in": "2026-10-23T00:00:00Z",
+    "clock_out": "2026-10-23T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "pending",
+    "advisor_comment": "",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 44,
+  "fields": {
+    "placement": 4,
+    "date": "2026-10-26",
+    "clock_in": "2026-10-26T00:00:00Z",
+    "clock_out": "2026-10-26T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "pending",
+    "advisor_comment": "",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 45,
+  "fields": {
+    "placement": 5,
+    "date": "2026-10-19",
+    "clock_in": "2026-10-19T00:00:00Z",
+    "clock_out": "2026-10-19T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 46,
+  "fields": {
+    "placement": 5,
+    "date": "2026-10-20",
+    "clock_in": "2026-10-20T00:00:00Z",
+    "clock_out": "2026-10-20T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 47,
+  "fields": {
+    "placement": 5,
+    "date": "2026-10-21",
+    "clock_in": "2026-10-21T00:00:00Z",
+    "clock_out": "2026-10-21T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 48,
+  "fields": {
+    "placement": 5,
+    "date": "2026-10-22",
+    "clock_in": "2026-10-22T00:00:00Z",
+    "clock_out": "2026-10-22T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 49,
+  "fields": {
+    "placement": 5,
+    "date": "2026-10-23",
+    "clock_in": "2026-10-23T00:00:00Z",
+    "clock_out": "2026-10-23T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 50,
+  "fields": {
+    "placement": 5,
+    "date": "2026-10-26",
+    "clock_in": "2026-10-26T00:00:00Z",
+    "clock_out": "2026-10-26T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 51,
+  "fields": {
+    "placement": 5,
+    "date": "2026-10-27",
+    "clock_in": "2026-10-27T00:00:00Z",
+    "clock_out": "2026-10-27T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 52,
+  "fields": {
+    "placement": 5,
+    "date": "2026-10-28",
+    "clock_in": "2026-10-28T00:00:00Z",
+    "clock_out": "2026-10-28T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 53,
+  "fields": {
+    "placement": 5,
+    "date": "2026-10-29",
+    "clock_in": "2026-10-29T00:00:00Z",
+    "clock_out": "2026-10-29T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 54,
+  "fields": {
+    "placement": 5,
+    "date": "2026-10-30",
+    "clock_in": "2026-10-30T00:00:00Z",
+    "clock_out": "2026-10-30T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 55,
+  "fields": {
+    "placement": 5,
+    "date": "2026-11-02",
+    "clock_in": "2026-11-02T00:00:00Z",
+    "clock_out": "2026-11-02T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 56,
+  "fields": {
+    "placement": 5,
+    "date": "2026-11-03",
+    "clock_in": "2026-11-03T00:00:00Z",
+    "clock_out": "2026-11-03T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 57,
+  "fields": {
+    "placement": 5,
+    "date": "2026-11-04",
+    "clock_in": "2026-11-04T00:00:00Z",
+    "clock_out": "2026-11-04T08:00:00Z",
+    "tasks": "Developed REST API endpoints and wrote unit tests.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 58,
+  "fields": {
+    "placement": 5,
+    "date": "2026-11-05",
+    "clock_in": "2026-11-05T00:00:00Z",
+    "clock_out": "2026-11-05T08:00:00Z",
+    "tasks": "Fixed UI bugs and attended the daily stand-up.",
+    "status": "approved",
+    "advisor_comment": "",
+    "reviewed_by": 2,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 59,
+  "fields": {
+    "placement": 5,
+    "date": "2026-11-06",
+    "clock_in": "2026-11-06T00:00:00Z",
+    "clock_out": "2026-11-06T08:00:00Z",
+    "tasks": "Prepared database queries and optimised slow reports.",
+    "status": "pending",
+    "advisor_comment": "",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+},
+{
+  "model": "app.timelog",
+  "pk": 60,
+  "fields": {
+    "placement": 5,
+    "date": "2026-11-09",
+    "clock_in": "2026-11-09T00:00:00Z",
+    "clock_out": "2026-11-09T08:00:00Z",
+    "tasks": "Documented the deployment process for the team.",
+    "status": "pending",
+    "advisor_comment": "",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}
+]

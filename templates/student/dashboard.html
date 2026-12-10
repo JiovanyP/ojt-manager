@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}My OJT · OJT Manager{% endblock %}
+{% block content %}
+{% if not placement %}
+  <div class="alert alert-warning">No OJT placement is assigned to your account yet. Please contact your advisor or the administrator.</div>
+{% else %}
+<div class="row g-3 mb-3">
+  <div class="col-12 col-lg-8">
+    <div class="card h-100"><div class="card-body">
+      <div class="d-flex justify-content-between flex-wrap gap-2">
+        <div><h1 class="h5 mb-0">OJT progress</h1>
+          <div class="text-muted small"><span id="company"></span> · Advisor: <span id="advisor"></span></div></div>
+        <div id="risk"></div>
+      </div>
+      <div class="my-3" id="progress"></div>
+      <div class="row text-center">
+        <div class="col-4"><div class="stat-value" id="approved">–</div><div class="text-muted small">Approved hrs</div></div>
+        <div class="col-4"><div class="stat-value" id="pending">–</div><div class="text-muted small">Pending hrs</div></div>
+        <div class="col-4"><div class="stat-value" id="required">–</div><div class="text-muted small">Required hrs</div></div>
+      </div>
+    </div></div>
+  </div>
+  <div class="col-12 col-lg-4">
+    <div class="card h-100"><div class="card-body d-flex flex-column">
+      <h2 class="h5">Today</h2>
+      <p class="text-muted flex-grow-1" id="clock-status" aria-live="polite">Loading…</p>
+      <div class="d-grid gap-2 d-sm-flex">
+        <button class="btn btn-success flex-fill" id="btn-in" disabled>Clock in</button>
+        <button class="btn btn-danger flex-fill" id="btn-out" disabled>Clock out</button>
+      </div>
+    </div></div>
+  </div>
+</div>
+
+<div class="card mb-3"><div class="card-body">
+  <h2 class="h5">Hours – last 14 days</h2>
+  <div class="chart-box"><canvas id="chart" aria-label="Hours per day chart" role="img"></canvas></div>
+</div></div>
+
+<div class="card"><div class="card-body">
+  <h2 class="h5">Daily logs</h2>
+  <div class="table-responsive">
+    <table class="table table-hover align-middle mb-0">
+      <thead><tr><th>Date</th><th>Time</th><th>Hrs</th><th>Tasks</th><th>Status</th><th></th></tr></thead>
+      <tbody id="logs-body"></tbody>
+    </table>
+  </div>
+</div></div>
+
+<div class="modal fade" id="tasks-modal" tabindex="-1" aria-hidden="true"><div class="modal-dialog"><div class="modal-content">
+  <form id="tasks-form" novalidate>
+    <div class="modal-header"><h5 class="modal-title" id="tasks-title">Tasks</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+    <div class="modal-body">
+      <label class="form-label" for="tasks">Tasks accomplished</label>
+      <textarea class="form-control" id="tasks" name="tasks" rows="5" required minlength="10" maxlength="2000"></textarea>
+      <div class="invalid-feedback">Please describe your tasks (10–2000 characters).</div>
+    </div>
+    <div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button><button type="submit" class="btn btn-brand">Submit</button></div>
+  </form>
+</div></div></div>
+{% endif %}
+{% endblock %}
+{% block scripts %}{% if placement %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="{% static 'js/student.js' %}"></script>{% endif %}{% endblock %}

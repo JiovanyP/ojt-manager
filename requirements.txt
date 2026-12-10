@@ -1,0 +1,5 @@
+Django>=4.2,<6.0
+python-dotenv>=1.0
+# Optional – only if you use MySQL / PostgreSQL:
+# mysqlclient>=2.2
+# psycopg2-binary>=2.9

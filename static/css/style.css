@@ -1,0 +1,17 @@
+:root {
+  --brand: #1f4e79;
+  --brand-dark: #153754;
+  --surface: #f4f6fa;
+  --radius: .75rem;
+}
+body { background: var(--surface); }
+.navbar { background: var(--brand); }
+.card { border: 0; border-radius: var(--radius); box-shadow: 0 1px 4px rgba(0, 0, 0, .08); }
+.btn-brand { background: var(--brand); border-color: var(--brand); color: #fff; }
+.btn-brand:hover { background: var(--brand-dark); border-color: var(--brand-dark); color: #fff; }
+.stat-value { font-size: 1.75rem; font-weight: 700; color: var(--brand); line-height: 1.1; }
+.chart-box { position: relative; height: 260px; }
+.auth-card { max-width: 560px; margin: 2rem auto; }
+.table td, .table th { vertical-align: middle; }
+.task-cell { max-width: 320px; white-space: pre-wrap; word-break: break-word; }
+@media (max-width: 575.98px) { .stat-value { font-size: 1.4rem; } .task-cell { max-width: 200px; } }
